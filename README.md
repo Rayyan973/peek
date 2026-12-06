@@ -1,0 +1,1 @@
+###### fun little side project that aims to parse an image in ppm format and display it using the SDL3 lib.
